@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>The Holy Bible — KJV</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700&family=Inter:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+
+  <body>
+    <!-- 🕊️ Header -->
+    <header class="nav">
+      <div class="nav-inner">
+        <div class="title-bar">
+          <!-- ✨ Left Buttons -->
+          <div class="left-controls">
+            <button id="miraclesToggle" class="control-btn">✨ Miracles</button>
+            <button id="parablesToggle" class="control-btn">🕊️ Parables</button>
+          </div>
+
+          <!-- 🕊️ Center Title -->
+          <div class="title-center">
+            <h1 class="logo">The Holy Bible</h1>
+            <p class="version">King James Version (KJV)</p>
+          </div>
+
+          <!-- 🌙 Right Buttons -->
+          <div class="right-controls">
+            <button id="themeToggle" class="control-btn">🌙 Dark Mode</button>
+            <button id="storiesToggle" class="control-btn">📖 Stories</button>
+          </div>
+        </div>
+
+        <!-- 📖 Verse of the Day -->
+        <div class="verse-bar">
+          <div class="verse-banner" id="verseOfDay">
+            Loading verse of the day...
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- 📜 Main Layout -->
+    <main class="layout">
+      <section class="reader">
+        <div class="toolbar">
+          <div class="selectors">
+            <select id="bookSelect" aria-label="Book"></select>
+            <select id="chapterSelect" aria-label="Chapter"></select>
+          </div>
+          <input
+            type="search"
+            id="searchInput"
+            placeholder="Search verses..."
+            aria-label="Search"
+          />
+        </div>
+
+        <div id="verses" class="verses page-flip">
+          <p style="opacity: 0.6">Select a book and chapter to begin reading.</p>
+        </div>
+      </section>
+
+      <aside class="sidebar">
+        <h2 class="sidebar-title">Highlights</h2>
+        <input
+          id="highlightSearch"
+          type="text"
+          placeholder="Search highlights..."
+          class="side-search"
+        />
+        <ul id="highlightList" class="highlight-list">
+          <li style="opacity: 0.6">Right-click a verse to highlight it.</li>
+        </ul>
+
+        <h2 class="sidebar-title" style="margin-top:20px;">Notes</h2>
+        <input
+          id="noteSearch"
+          type="text"
+          placeholder="Search notes..."
+          class="side-search"
+        />
+        <ul id="noteList" class="highlight-list">
+          <li style="opacity: 0.6">Left-click a verse to add a note.</li>
+        </ul>
+      </aside>
+    </main>
+
+    <footer class="footer">
+      <p>
+        © 2025 — King James Version (Public Domain) • Built for devotion and
+        study with love ✝️
+      </p>
+    </footer>
+
+    <script src="script.js"></script>
+    <!-- 📝 Custom Note Modal -->
+<div id="noteModal" class="note-modal">
+  <div class="note-modal-content">
+    <h3 id="noteTitle">Add Note</h3>
+    <textarea id="noteInput" placeholder="Write your note here..."></textarea>
+    <div class="note-actions">
+      <button id="saveNoteBtn" class="control-btn">💾 Save</button>
+      <button id="cancelNoteBtn" class="control-btn">✖ Cancel</button>
+    </div>
+  </div>
+</div>
+  </body>
+</html>
